@@ -42,11 +42,15 @@
 ### 📊 GitHub Analysis Dashboard:
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayush9549&theme=dracula" alt="Activity Graph" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Ayush9549&show_icons=true&theme=dracula&hide_border=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayush9549&theme=dracula&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Ayush9549&theme=dracula&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/22D3EE/Ayush9549" alt="Contribution Graph" />
 </p>
 
 ---
